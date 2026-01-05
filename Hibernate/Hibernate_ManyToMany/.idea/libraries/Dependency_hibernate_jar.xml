@@ -1,0 +1,27 @@
+<component name="libraryTable">
+  <library name="Dependency hibernate jar">
+    <CLASSES>
+      <root url="file://$PROJECT_DIR$/../../../Software/Dependency hibernate jar" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES>
+      <root url="file://$PROJECT_DIR$/../../../Program Files/Java/jdk-8.0.472.8-hotspot" />
+      <root url="file://$PROJECT_DIR$/../../../Program Files/Java/jdk-8.0.472.8-hotspot/sample/annotations/DependencyChecker/PluginChecker/src" />
+      <root url="file://$PROJECT_DIR$/../../../Program Files/Java/jdk-8.0.472.8-hotspot/sample/annotations/DependencyChecker/Plugins/src" />
+      <root url="file://$PROJECT_DIR$/../../../Program Files/Java/jdk-8.0.472.8-hotspot/sample/annotations/Validator/src" />
+      <root url="file://$PROJECT_DIR$/../../../Program Files/Java/jdk-8.0.472.8-hotspot/sample/forkjoin/mergesort" />
+      <root url="file://$PROJECT_DIR$/../../../Program Files/Java/jdk-8.0.472.8-hotspot/sample/jmx/jmx-scandir/src" />
+      <root url="file://$PROJECT_DIR$/../../../Program Files/Java/jdk-8.0.472.8-hotspot/sample/jmx/jmx-scandir/test" />
+      <root url="file://$PROJECT_DIR$/../../../Program Files/Java/jdk-8.0.472.8-hotspot/sample/lambda/BulkDataOperations/src" />
+      <root url="file://$PROJECT_DIR$/../../../Program Files/Java/jdk-8.0.472.8-hotspot/sample/lambda/DefaultMethods" />
+      <root url="file://$PROJECT_DIR$/../../../Program Files/Java/jdk-8.0.472.8-hotspot/sample/nio/chatserver" />
+      <root url="file://$PROJECT_DIR$/../../../Program Files/Java/jdk-8.0.472.8-hotspot/sample/nio/file" />
+      <root url="file://$PROJECT_DIR$/../../../Program Files/Java/jdk-8.0.472.8-hotspot/sample/nio/multicast" />
+      <root url="file://$PROJECT_DIR$/../../../Program Files/Java/jdk-8.0.472.8-hotspot/sample/nio/server" />
+      <root url="file://$PROJECT_DIR$/../../../Program Files/Java/jdk-8.0.472.8-hotspot/sample/scripting/scriptpad/src" />
+      <root url="file://$PROJECT_DIR$/../../../Program Files/Java/jdk-8.0.472.8-hotspot/sample/try-with-resources/src" />
+    </SOURCES>
+    <jarDirectory url="file://$PROJECT_DIR$/../../../Software/Dependency hibernate jar" recursive="false" />
+    <jarDirectory url="file://$PROJECT_DIR$/../../../Program Files/Java/jdk-8.0.472.8-hotspot" recursive="false" type="SOURCES" />
+  </library>
+</component>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Collections/src" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Core Java/ExceptionDemo" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Hibernate/HibernateCacheManagement" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Hibernate/Inheritance/Defult_Inheritance_Strategy" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Hibernate/Inheritance/Joined" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Hibernate/Inheritance/Single_table_inheritance" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Hibernate/Inheritance/Table_per_class" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Hibernate/NamedQuery" vcs="Git" />
+  </component>
+</project>
